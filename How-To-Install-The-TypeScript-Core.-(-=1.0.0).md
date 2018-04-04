@@ -44,4 +44,4 @@ The install command will ask you some questions to preconfigure the basics of yo
 
 The node will start from **height 0** and it might take some time to get it up to sync with the network.
 
-If you wish to you can always use a verified snapshot that will significantly drop the time needed for your node to get up in sync. For this please refer to the Wiki page [Managing your node](../Managing-your-node)
+If you wish to you can always use a verified snapshot that will significantly drop the time needed for your node to get up in sync. For this please refer to the Wiki page [Managing your node](./Managing-your-node)
