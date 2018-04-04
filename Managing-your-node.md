@@ -1,18 +1,26 @@
-Managing your node is an important task. The new TypeScript core comes with some facilities that will help you perform normal operations such as starting,stopping,backupping and more.
+Managing your node is an important task. The new TypeScript core comes with some facilities that will help you perform normal operations such as starting, stopping, backing up and more.
 
 ## Manager.sh
 
-To access manager.sh script you just need to enter the `rise` folder. When calling the manager without parameters an help screen will be shown.
+To access manager.sh script you just need to enter the `rise` folder. 
+
+```
+rise@risenode:~$ cd rise
+```
+
+When calling the manager without parameters an help screen will be shown.
 
 ### Checking status
 This command will help you understand the current node situation.
+It will spit out basic informations such as PID (Process ID), current block height and status of the dependencies (DB and Redis). A normal status message will look like this:
 
 ```
-./manager.sh status
+rise@risenode:~/rise$ ./manager.sh status
+
+√ DB is running [4285]
+√ Redis is running [4294]
+√ NODE is running [4337] - [H=11999]
 ```
-
-It will spit out basic informations such as PID (Process ID) and other things.
-
 
 ### Stopping node or dependency
 Some times you'd like to stop the node or a dependency. The manager can help you with that and will automatically stop the desired entity.
@@ -34,7 +42,7 @@ Example:
 ```
 
 ### Reload
-In such cases you'll need to reload an entity. This command is basically a wrapper for `stop` + `start` and it follows the same syntax of those commands
+Sometimes you'll need to reload an entity. This command is basically a wrapper for `stop` + `start` and it follows the same syntax of those commands.
 
 ### Backup
 This command will perform a DataBase backup handling all the operations involved to safely produce a backup.
@@ -45,7 +53,7 @@ Example:
 ./manager.sh backup
 ```
 
-It accepts no arguments.
+It accepts no arguments. By default, the backups will be saved in `/home/rise/rise/data/backups/`, assuming your non-root user's home dir is `/home/rise/`. A symlink `data/backups/latest` will be created pointing to the latest available backup.
 
 ### Restore Backup
 When you need to restore a backup (or a verified snapshot) you can use this command by providing the file containing the backup.
@@ -58,6 +66,4 @@ Example:
 **Important** If the backup is not within the `rise` folder please provide **full absolute path**
 
 If you already have a backup performed with the backup command, `restoreBackup` will use the latest backup in case you don't provide any file argument.
-
-
 
