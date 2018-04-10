@@ -9,7 +9,7 @@ Managing your node is an important task. The new TypeScript core comes with some
   - [Reload](#reload)
   - [Backup](#backup)
   - [Restore Backup](#restore-backup)
-  - [Restore verified snapshot](#Restore-verified-snapshot)
+  - [Restore verified snapshot](#restore-verified-snapshot)
 
 ## Manager.sh
 
