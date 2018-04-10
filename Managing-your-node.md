@@ -9,7 +9,7 @@ Managing your node is an important task. The new TypeScript core comes with some
   - [Reload](#reload)
   - [Backup](#backup)
   - [Restore Backup](#restore-backup)
-
+  - [Restore verified snapshot](#Restore-verified-snapshot)
 
 ## Manager.sh
 
@@ -78,3 +78,17 @@ Example:
 
 If you already have a backup performed with the backup command, `restoreBackup` will use the latest backup in case you don't provide any file argument.
 
+### Restore verified snapshot
+When you install the node it will try to sync from start. If you want to get up to speed faster you could consider using a verified snapshot.
+
+In case of mainnet:
+```
+wget https://downloads.rise.vision/snapshots/mainnet/latest -O latestsnap.gz
+./manager.sh restoreBackup latestsnap.gz
+```
+
+In case of testnet:
+```
+wget https://downloads.rise.vision/snapshots/testnet/latest -O latestsnap.gz
+./manager.sh restoreBackup latestsnap.gz
+```
