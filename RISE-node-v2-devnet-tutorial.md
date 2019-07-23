@@ -25,7 +25,7 @@ wget --quiet -O - https://deb.nodesource.com/setup_10.x | sudo bash; sudo apt in
 
 **RISE CLI**
 ```shell script
-wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/download/latest/rise; chmod +x rise
+wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/latest/download/rise; chmod +x rise
 ```
 
 **RISE source**
