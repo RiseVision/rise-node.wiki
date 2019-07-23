@@ -1,0 +1,90 @@
+# Setup RISE node v2 on Ubuntu
+
+This tutorial shows step-by-step instructions on how to setup and start a RISE node on the latest Ubuntu 18.04 LTS. It includes changing the NodeJS and PostgreSQL versions shipped with the OS to the ones required by RISE.
+
+## Requirements
+
+- Ubuntu 18.04 LTS
+- Public IP
+
+## Steps
+
+### Create a new directory
+
+```shell script
+mkdir ~/devnet
+cd ~/devnet
+```
+
+### Install dependencies
+
+**Node.js v10**
+```shell script
+wget --quiet -O - https://deb.nodesource.com/setup_10.x | sudo bash; sudo apt install nodejs
+```
+
+**RISE CLI**
+```shell script
+wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/download/latest/rise; chmod +x rise
+```
+
+**RISE source**
+```shell script
+./rise download
+```
+
+### Install DB dependencies
+
+**Install PostgreSQL (default version)**
+```shell script
+sudo ./rise db install
+```
+
+**Add PostgreSQL v11 repositories**
+```shell script
+sudo sh /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh
+```
+
+**Install PostgreSQL v11**
+```shell script
+sudo apt install postgresql-11
+```
+
+### Create & start the DB
+
+**Stop the default PostgreSQL**
+```shell script
+sudo service postgresql stop
+```
+
+**Create a new DB (change YOUR_USERNAME to your username)**
+```shell script
+sudo su - postgres
+/home/YOUR_USERNAME/devnet/rise db init --network devnet
+```
+
+You can start that DB later using `db start` instead of `db init`.
+
+**Log out of "postgres" user**
+
+`Press CTRL+D`
+
+### Start RISE node
+```shell script
+./rise node start --network devnet
+```
+
+### Check the status
+```shell script
+./rise node status --network devnet
+```
+
+### Export DB
+```shell script
+./rise node export-db --network devnet
+```
+
+### Import DB
+```shell script
+./rise node import-db --network devnet
+```
