@@ -52,7 +52,7 @@ sudo apt install postgresql-11
 
 ### Create & start the DB
 
-**Stop the default PostgreSQL**
+**Stop the default PostgreSQL service**
 ```shell script
 sudo service postgresql stop
 ```
