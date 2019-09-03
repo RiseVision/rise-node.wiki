@@ -1,0 +1,31 @@
+# Migrate a v1 RISE node to RISE v2
+
+This tutorial shows step-by-step instructions on how to migrate your old v1 RISE node to the new v2 RISE network. Currently it's for testnet only, with mainnet following shortly after a successful migration.
+
+## Process overview
+
+1. Community agrees on a specific migration block (block on which everyone will switch their nodes)
+2. Everyone logs into their terminal and issues 2 commands - one to get RISE CLI tool and one to start watching the blocks changes
+3. Once the migration block has been reached, RISE CLI will automatically stop, migrate and start the new version
+
+## Migration steps
+
+1. Log into your server and go to the v1 RISE node directory
+2. Download RISE CLI <br />
+  `wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/latest/download/rise; chmod +x rise`
+3. Enter screen to hold the session after you log out <br />
+  `screen`
+4. Run `./rise migrate --blockHeight XXX`
+
+## Starting the RISE node
+
+Starting a migrated RISE node is very similar to starting a regular v2 node, with the difference of `--v1` param, which will automatically use the DB from the previous version.
+
+`./rise node start --v1`
+
+To find out more about RISE CLI, run `./rise`.
+
+## Known issues
+
+- current RISE v2 needs to be started manually
+- cronjob from v1 may still be there, trying to run the v1 node
