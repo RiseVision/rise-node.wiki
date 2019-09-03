@@ -14,8 +14,8 @@ There's an [asciinema recording of this tutorial](https://asciinema.org/a/FfifqG
 ### Create a new directory
 
 ```shell script
-mkdir ~/devnet
-cd ~/devnet
+mkdir ~/testnet
+cd ~/testnet
 ```
 
 ### Install dependencies
@@ -62,7 +62,7 @@ sudo service postgresql stop
 **Create a new DB (change YOUR_USERNAME to your username)**
 ```shell script
 sudo su - postgres
-/home/YOUR_USERNAME/devnet/rise db init --network devnet
+/home/YOUR_USERNAME/testnet/rise db init --network testnet
 ```
 
 You can start that DB later using `db start` instead of `db init`.
@@ -73,20 +73,20 @@ You can start that DB later using `db start` instead of `db init`.
 
 ### Start RISE node
 ```shell script
-./rise node start --network devnet
+./rise node start --network testnet
 ```
 
 ### Check the status
 ```shell script
-./rise node status --network devnet
+./rise node status --network testnet
 ```
 
 ### Export DB
 ```shell script
-./rise node export-db --network devnet
+./rise node export-db --network testnet
 ```
 
 ### Import DB
 ```shell script
-./rise node import-db --network devnet
+./rise node import-db --network testnet
 ```
