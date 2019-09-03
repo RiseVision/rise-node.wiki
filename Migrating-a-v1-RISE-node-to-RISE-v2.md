@@ -1,5 +1,3 @@
-# Migrate a v1 RISE node to RISE v2
-
 This tutorial shows step-by-step instructions on how to migrate your old v1 RISE node to the new v2 RISE network. Currently it's for testnet only, with mainnet following shortly after a successful migration.
 
 ## Process overview
