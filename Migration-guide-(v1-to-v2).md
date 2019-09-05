@@ -5,6 +5,7 @@ This tutorial shows step-by-step instructions on how to migrate your old v1 RISE
 1. Community agrees on a specific migration block (block on which everyone will switch their nodes)
 2. Everyone logs into their terminal and issues 2 commands - one to get RISE CLI tool and one to start watching the blocks changes
 3. Once the migration block has been reached, RISE CLI will automatically stop, migrate and start the new version
+4. Migration is scheduled for `2019-09-10T13:43:04.644Z` (Tuesday)
 
 ## Migration steps
 
@@ -13,7 +14,7 @@ This tutorial shows step-by-step instructions on how to migrate your old v1 RISE
   `wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/latest/download/rise; chmod +x rise`
 3. Enter screen to hold the session after you log out <br />
   `screen`
-4. Run `./rise migrate --blockHeight XXX`
+4. Run `./rise migrate --blockHeight 344714`
 
 ## Starting the RISE node
 
