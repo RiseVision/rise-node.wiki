@@ -9,12 +9,14 @@ This tutorial shows step-by-step instructions on how to migrate your old v1 RISE
 
 ## Migration steps
 
-1. Log into your server and go to the v1 RISE node directory
+1. Log into your server and go to the RISE v1 directory
 2. Download RISE CLI <br />
   `wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/latest/download/rise; chmod +x rise`
-3. Enter screen to hold the session after you log out <br />
-  `screen`
-4. Run `./rise migrate --blockHeight 344714`
+3. Run `screen` to keep the session active after you disconnect <br />
+  `sudo apt install screen` if needed
+4. Run `./rise migrate`
+5. Wait till `2019-09-10T13:43:04.644Z` for the migration to happen
+6. You can go back to the active session by running `screen -x`
 
 ## Starting the RISE node
 
