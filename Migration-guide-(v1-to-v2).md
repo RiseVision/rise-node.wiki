@@ -10,23 +10,20 @@ This tutorial shows step-by-step instructions on how to migrate your old v1 RISE
 ## Migration steps
 
 1. Log into your server and go to the RISE v1 directory
+1. Install Node.js v10 <br />
+  `wget --quiet -O - https://deb.nodesource.com/setup_10.x | sudo bash; sudo apt install nodejs`
 2. Download RISE CLI <br />
   `wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/latest/download/rise; chmod +x rise`
 3. Run `screen` to keep the session active after you disconnect <br />
-  `sudo apt install screen` if needed
+  `sudo apt install screen` if not installed
 4. Run `./rise migrate`
 5. Wait till `2019-09-10T13:43:04.644Z` for the migration to happen
 6. You can go back to the active session by running `screen -x`
 
-## Starting the RISE node
+## Starting RISE node v2
 
-Starting a migrated RISE node is very similar to starting a regular v2 node, with the difference of `--v1` param, which will automatically use the DB from the previous version.
+Starting a migrated RISE node is very similar to starting a regular v2 node, with the difference of `--v1` param, which will automatically use the DB shipped with the previous version.
 
 `./rise node start --v1`
 
 To find out more about RISE CLI, run `./rise`.
-
-## Known issues
-
-- current RISE v2 needs to be started manually
-- cronjob from v1 may still be there, trying to run the v1 node
