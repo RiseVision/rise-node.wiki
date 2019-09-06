@@ -16,7 +16,7 @@ This tutorial shows step-by-step instructions on how to migrate your old v1 RISE
   `wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/latest/download/rise; chmod +x rise`
 3. Run `screen` to keep the session active after you disconnect <br />
   `sudo apt install screen` if not installed
-4. Run `./rise migrate`
+4. Run `./rise migrate --network testnet`
 5. Wait till `2019-09-10T13:43:04.644Z` for the migration to happen
 6. You can go back to the active session by running `screen -x`
 
