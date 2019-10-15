@@ -2,6 +2,8 @@
 
 This tutorial shows step-by-step instructions on how to setup and start a RISE node on the latest Ubuntu 18.04 LTS. It includes changing the NodeJS and PostgreSQL versions shipped with the OS to the ones required by RISE.
 
+Following shows a **testnet** example. This can be easily be switched to **mainnet** or **devnet**, by simply replacing the network name.
+
 There's an [asciinema recording of this tutorial](https://asciinema.org/a/FfifqG1nq3sDxjBVXxKxrs5Z7) available.
 
 ## Requirements
