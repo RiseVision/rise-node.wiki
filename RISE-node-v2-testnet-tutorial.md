@@ -59,6 +59,7 @@ sudo apt install postgresql-11
 **Stop the default PostgreSQL service**
 ```shell script
 sudo service postgresql stop
+sudo systemctl disable postgresql
 ```
 
 **Create a new DB (change YOUR_USERNAME to your username)**
