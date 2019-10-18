@@ -28,4 +28,8 @@ Starting a migrated RISE node is very similar to starting a regular v2 node, wit
 
 `./rise node start --v1`
 
+### Checking Current Status
+
+`./rise node status --v1`
+
 To find out more about RISE CLI, run `./rise`.
