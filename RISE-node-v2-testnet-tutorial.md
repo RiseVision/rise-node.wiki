@@ -35,6 +35,7 @@ wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/latest/dow
 **RISE source**
 ```shell script
 ./rise download
+./rise update-cli
 sudo ./rise node install-deps
 ```
 
