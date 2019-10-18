@@ -35,7 +35,7 @@ wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/latest/dow
 **RISE source**
 ```shell script
 ./rise download
-sudo ./rise install-deps
+sudo ./rise node install-deps
 ```
 
 ### Install DB dependencies
