@@ -53,4 +53,9 @@ sudo ./rise node setup --network testnet
 # export a DB file
 ./rise node export-db --file XYZ
 ./rise node export-db --file XYZ --network testnet
+
+# update an existing v2 node
+./rise update-cli
+sudo ./rise node setup # for mainnet
+sudo ./rise node setup --network testnet # for testnet
 ```
