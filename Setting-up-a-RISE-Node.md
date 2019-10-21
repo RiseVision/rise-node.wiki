@@ -18,44 +18,43 @@ wget --quiet -O - https://deb.nodesource.com/setup_10.x | sudo bash; sudo apt in
 # install the latest RISE CLI
 wget --quiet -O rise https://github.com/RiseVision/rise-node/releases/latest/download/rise; chmod +x rise
 
-# copy your `node_config.json` to this dir
+# copy your `node_config.json` to this dir (optional)
 ```
 
 ## Set up a node
 
-Use one of the below to setup a node. It'll pick up your `node_config.json` from the current dir, set up the crontab and import the latest snapshot.
+The command below will set up a fresh RISE Node. It'll pick up your `node_config.json` from the current dir, configure crontab and import the latest snapshot.
 
 ```shell script
-# mainnet
 sudo ./rise node setup
-
-# testnet
-sudo ./rise node setup --network testnet
 ```
 
 ## Useful commands
+
 ```shell script
 # check the status
 ./rise node status
-./rise node status --network testnet
 
 # manually start a node
 ./rise node start
-./rise node start --network testnet
 
 # stop a node
 ./rise node stop
 
+# import the latest snapshot
+./rise node download-snapshot
+
 # import a DB file
-./rise node import-db --file XYZ
-./rise node import-db --file XYZ --network testnet
+./rise node import-db --file BACKUP_FILE
 
 # export a DB file
-./rise node export-db --file XYZ
-./rise node export-db --file XYZ --network testnet
+./rise node export-db
 
-# update an existing v2 node
+# upgrade a node
 ./rise update-cli
-sudo ./rise node setup # for mainnet
-sudo ./rise node setup --network testnet # for testnet
+sudo ./rise node setup
 ```
+
+## testnet
+
+If you'd like to join our testnet and help test new versions, append the `--network testnet` parameter to every `rise` command. Please direct your feedback to the [testnet channel on Slack](https://app.slack.com/client/T13E3TDMG/C1GJV82PJ), thank you.
